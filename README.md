@@ -24,10 +24,6 @@
 ![stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&bg_color=0D0A14&title_color=FF4FA3&text_color=E0D4FF&icon_color=B388FF&border_color=7B2FF7)
 ![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&bg_color=0D0A14&title_color=FF4FA3&text_color=E0D4FF&border_color=7B2FF7)
 
-</div>
 
-<div align="center">
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=0:FF4FA3,50:7B2FF7,100:0D0A14&height=120&section=footer)
 
 </div>
