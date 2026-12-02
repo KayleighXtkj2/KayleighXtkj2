@@ -1,124 +1,51 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:12001F,50:581C87,100:C084FC&text=Kayleigh%20Kauthar%20Katyusha&fontSize=35&fontColor=FFFFFF&stroke=FFFFFF&strokeWidth=1&animation=fadeIn&fontAlignY=50"/>
+![header](https://capsule-render.vercel.app/api?type=waving&color=0:0E0E10,50:6A0DAD,100:C084FC&height=220&section=header&text=Kayleigh%20Kauthar%20Katyusha&fontSize=40&fontColor=F5F0FF&fontAlignY=38&desc=Informatics%20Student&descAlignY=58&descSize=18&descColor=E9D5FF)
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=D8B4FE&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile+%E2%9C%A8;Informatics+Engineering+Student;Turning+ideas+into+code;One+step+closer+to+my+dreams" />
-
-<br>
-
-<img src="https://img.shields.io/badge/STATUS-LEARNING%20MODE-C084FC?style=for-the-badge&labelColor=170B24"/>
-<img src="https://img.shields.io/badge/UNIVERSITY-BUDI%20LUHUR-9333EA?style=for-the-badge&labelColor=170B24"/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1200&color=C084FC&center=true&vCenter=true&width=500&lines=Semester+1+Informatics+Student;Learning+to+Code+Every+Day;Building+My+First+Projects)](https://git.io/typing-svg)
 
 </div>
 
----
+## 💜 About Me
+
+- 🎓 Mahasiswa Teknik Informatika, semester 1
+- 🏫 Universitas Budi Luhur
+- 🔭 Sedang belajar: Python, HTML/CSS, Git
+- 🎯 Target: membangun proyek pertama
+- 💻 Interest: Programming & Web Development
+- 💜 Favorite Color: Purple
+
+## 🛠️ Tech Stack
+
+![Python](https://img.shields.io/badge/Python-6A0DAD?style=for-the-badge&logo=python&logoColor=FFFFFF)
+![Git](https://img.shields.io/badge/Git-8B5CF6?style=for-the-badge&logo=git&logoColor=FFFFFF)
+![HTML5](https://img.shields.io/badge/HTML5-C084FC?style=for-the-badge&logo=html5&logoColor=1C1C1E)
+![CSS3](https://img.shields.io/badge/CSS3-1C1C1E?style=for-the-badge&logo=css3&logoColor=C084FC)
+![GitHub](https://img.shields.io/badge/GitHub-1C1C1E?style=for-the-badge&logo=github&logoColor=C084FC)
+
+## 📊 GitHub Stats
 
 <div align="center">
 
-### ✦ ABOUT ME ✦
+![stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&bg_color=0E0E10&title_color=C084FC&text_color=F5F0FF&icon_color=A855F7&border_color=6A0DAD&hide_border=false)
+
+![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&bg_color=0E0E10&title_color=C084FC&text_color=F5F0FF&border_color=6A0DAD&hide_border=false)
 
 </div>
 
-```python
-class Developer:
-    def __init__(self):
-        self.name = "Kayleigh Kauthar Katyusha"
-        self.role = "Informatics Engineering Student"
-        self.university = "Universitas Budi Luhur"
-        self.semester = 1
-        self.interests = [
-            "Programming",
-            "Technology",
-            "Web Development"
-        ]
-        self.currently_learning = [
-            "HTML",
-            "CSS",
-            "Python"
-        ]
+## 🌷 My Goals
 
-    def motto(self):
-        return "Learn, Create, and Never Stop Growing."
-
-me = Developer()
-```
-
----
+- [x] Start learning programming
+- [x] Explore HTML and CSS
+- [ ] Improve Python skills
+- [ ] Build my first website
+- [ ] Create a personal portfolio
 
 <div align="center">
 
-### ✦ MY TECH STACK ✦
+### ✨ Keep Learning, Keep Growing ✨
 
-<img src="https://skillicons.dev/icons?i=html,css,python,vscode,git,github&theme=dark" />
-
-</div>
-
----
-
-### ✦ WHAT I'M WORKING ON ✦
-
-<details>
-<summary>💻 Programming Journey</summary>
-
-- Learning programming fundamentals.
-- Understanding Python syntax and logic.
-- Exploring HTML and CSS.
-- Practicing problem-solving.
-- Building small coding projects.
-
-</details>
-
-<details>
-<summary>🌱 Future Goals</summary>
-
-- [ ] Master programming fundamentals.
-- [ ] Create a personal portfolio website.
-- [ ] Improve Python skills.
-- [ ] Learn JavaScript.
-- [ ] Build my own application.
-- [ ] Become a Software Developer.
-
-</details>
-
----
-
-<div align="center">
-
-### ✦ GITHUB ANALYTICS ✦
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=true&bg_color=170B24&title_color=D8B4FE&icon_color=C084FC&text_color=FFFFFF"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&hide_border=true&bg_color=170B24&title_color=D8B4FE&text_color=FFFFFF"/>
-
-<br>
-
-<img width="65%" src="https://streak-stats.demolab.com?user=USERNAME&hide_border=true&background=170B24&ring=C084FC&fire=F0ABFC&currStreakLabel=D8B4FE&sideLabels=FFFFFF&dates=AAAAAA"/>
-
-</div>
-
----
-
-<div align="center">
-
-### ✦ FIND ME HERE ✦
-
-<a href="https://github.com/USERNAME">
-<img src="https://img.shields.io/badge/GitHub-170B24?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-
-<a href="https://instagram.com/INSTAGRAM_USERNAME">
-<img src="https://img.shields.io/badge/Instagram-170B24?style=for-the-badge&logo=instagram&logoColor=E879F9"/>
-</a>
-
-<a href="https://linkedin.com/in/LINKEDIN_USERNAME">
-<img src="https://img.shields.io/badge/LinkedIn-170B24?style=for-the-badge&logo=linkedin&logoColor=60A5FA"/>
-</a>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:170B24,50:581C87,100:C084FC&height=130&section=footer"/>
-
-**Thanks for visiting my little corner of GitHub! ♡**
+![footer](https://capsule-render.vercel.app/api?type=waving&color=0:C084FC,50:6A0DAD,100:0E0E10&height=120&section=footer)
 
 </div>
